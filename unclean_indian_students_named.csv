@@ -1,0 +1,101 @@
+ID,Name,Age,Class,Gender,School,Marks,Grade,Fees_Pending
+1,Mohit,,5,Male,Gyan Sagar School,,B,
+2,Rhea,,7,Male,Delhi Public School,,A,
+3,Heena,12.0,9,Female,DAV School,52.0,B,
+4,Lakshmi,,7,Female,DAV School,,A,3836.0
+5,Pooja,,10,Male,DAV School,,E,
+6,Suresh,,10,Male,Kendriya Vidyalaya,90.0,E,
+7,Naveen,13.0,12,Female,DAV School,44.0,A,
+8,Keshav,11.0,8,Male,DAV School,,,
+9,Parul,,6,Female,Gyan Sagar School,,A,3035.0
+10,Rohini,17.0,10,Male,Amity International,,A,
+11,Tanya,,6,Male,Gyan Sagar School,32.0,C,1995.0
+12,Sonia,13.0,8,Male,Kendriya Vidyalaya,72.0,E,
+13,Pooja,,7,Male,Delhi Public School,46.0,C,
+14,Rohit,,5,Male,DAV School,97.0,,
+15,Rajesh,15.0,12,Male,Gyan Sagar School,,D,255.0
+16,Hemant,,6,Female,DAV School,39.0,C,4983.0
+17,Sanya,,10,Female,Gyan Sagar School,,D,
+18,Ananya,11.0,11,Female,Kendriya Vidyalaya,,D,
+19,Heena,,11,Female,Amity International,77.0,,3885.0
+20,Arjun,11.0,11,Male,Amity International,46.0,E,
+21,Charu,,10,Female,Delhi Public School,,C,848.0
+22,Aditya,17.0,6,Female,Gyan Sagar School,77.0,C,4703.0
+23,Pallavi,18.0,9,Male,Kendriya Vidyalaya,,C,2875.0
+24,Varun,,6,Male,Delhi Public School,41.0,D,
+25,Ashish,,9,Female,Gyan Sagar School,40.0,B,1289.0
+26,Siddharth,,12,Female,DAV School,,C,1765.0
+27,Monika,16.0,9,Female,Gyan Sagar School,69.0,B,3237.0
+28,Aakash,,8,Male,Amity International,,A,
+29,Lalit,16.0,7,Female,Gyan Sagar School,,A,3252.0
+30,Kapil,,6,Female,Gyan Sagar School,,,
+31,Meera,16.0,10,Male,Gyan Sagar School,,A,3577.0
+32,Kriti,,6,Female,Amity International,73.0,C,1377.0
+33,Tarun,11.0,10,Female,Kendriya Vidyalaya,60.0,B,2096.0
+34,Sneha,12.0,7,Female,DAV School,,,2589.0
+35,Rohini,,12,Female,Amity International,,E,
+36,Aayush,17.0,5,Female,Amity International,39.0,E,
+37,Aayush,18.0,12,Male,Amity International,90.0,A,3690.0
+38,Ashish,11.0,5,Male,DAV School,86.0,C,
+39,Vishal,,5,Female,Delhi Public School,72.0,E,
+40,Yash,,6,Male,Amity International,,B,4874.0
+41,Vivek,,10,Male,Gyan Sagar School,,E,2964.0
+42,Payal,14.0,8,Female,DAV School,54.0,B,1269.0
+43,Kiran,11.0,10,Male,Gyan Sagar School,78.0,B,1481.0
+44,Rajiv,17.0,11,Female,Kendriya Vidyalaya,,,3677.0
+45,Aarti,,12,Male,Amity International,,C,
+46,Divya,13.0,9,Male,DAV School,77.0,,4226.0
+47,Alok,11.0,9,Female,Gyan Sagar School,,A,
+48,Monika,,5,Female,Gyan Sagar School,77.0,D,
+49,Rhea,,6,Female,Kendriya Vidyalaya,47.0,C,3870.0
+50,Shivani,,5,Male,Delhi Public School,62.0,B,
+51,Meera,14.0,9,Male,Delhi Public School,,,3744.0
+52,Meera,17.0,8,Male,Amity International,84.0,E,2890.0
+53,Ajay,16.0,6,Female,Delhi Public School,97.0,D,3851.0
+54,Rekha,,9,Male,Amity International,,B,
+55,Manish,,10,Male,DAV School,91.0,B,
+56,Neha,14.0,5,Male,Delhi Public School,,E,
+57,Yash,10.0,9,Female,Delhi Public School,,A,
+58,Bhavna,,10,Male,DAV School,,E,2184.0
+59,Heena,16.0,11,Male,Gyan Sagar School,,A,
+60,Mohit,,12,Female,Kendriya Vidyalaya,,D,
+61,Naveen,,5,Male,DAV School,76.0,A,
+62,Neha,12.0,8,Female,Amity International,79.0,E,
+63,Suresh,,6,Male,Gyan Sagar School,,C,2283.0
+64,Meera,10.0,12,Female,Gyan Sagar School,,C,3655.0
+65,Naveen,,8,Male,Kendriya Vidyalaya,,B,3646.0
+66,Chanchal,,6,Female,Amity International,50.0,C,4167.0
+67,Kabir,13.0,8,Female,Delhi Public School,,D,4519.0
+68,Naveen,11.0,9,Female,DAV School,,D,4709.0
+69,Shreya,15.0,12,Female,Gyan Sagar School,74.0,E,4815.0
+70,Gaurav,,5,Male,Gyan Sagar School,,B,
+71,Tushar,,9,Male,Amity International,,B,2480.0
+72,Shruti,12.0,7,Female,Gyan Sagar School,35.0,A,
+73,Preeti,,5,Female,Gyan Sagar School,,D,
+74,Tanvi,17.0,5,Male,DAV School,,D,
+75,Geeta,,10,Female,DAV School,,E,4601.0
+76,Reema,,6,Female,DAV School,61.0,A,
+77,Vishal,16.0,7,Female,Gyan Sagar School,70.0,B,
+78,Keshav,,5,Male,DAV School,,B,
+79,Ishita,,12,Female,Amity International,98.0,A,3530.0
+80,Poonam,,10,Male,DAV School,36.0,C,
+81,Rajat,,9,Male,Kendriya Vidyalaya,,C,
+82,Madhuri,12.0,11,Male,Delhi Public School,34.0,,
+83,Mohan,17.0,7,Female,Gyan Sagar School,70.0,D,
+84,Shruti,,9,Female,Delhi Public School,,,
+85,Swati,14.0,12,Female,Gyan Sagar School,59.0,E,3935.0
+86,Lakshmi,16.0,8,Male,Gyan Sagar School,44.0,A,
+87,Ankit,,8,Female,Gyan Sagar School,90.0,,1131.0
+88,Poonam,,11,Female,Kendriya Vidyalaya,,E,
+89,Naveen,17.0,8,Female,Gyan Sagar School,68.0,C,2367.0
+90,Umesh,,12,Female,Gyan Sagar School,,A,
+91,Chirag,15.0,9,Male,Amity International,,D,
+92,Nikhil,,9,Male,Delhi Public School,60.0,A,4350.0
+93,Rekha,13.0,6,Female,Amity International,90.0,,1126.0
+94,Devansh,,12,Female,Kendriya Vidyalaya,,C,484.0
+95,Preeti,13.0,7,Female,Kendriya Vidyalaya,,D,
+96,Neha,,6,Female,Amity International,,B,
+97,Harsh,13.0,10,Male,DAV School,62.0,A,
+98,Sonia,13.0,11,Female,Gyan Sagar School,71.0,D,781.0
+99,Manish,,8,Male,Amity International,79.0,D,
+100,Tanvi,,10,Male,Delhi Public School,,C,
